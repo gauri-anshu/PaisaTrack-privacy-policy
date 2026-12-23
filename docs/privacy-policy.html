@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PaisaTrack (com.aistudio.paisatrack.mptrxk)</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      max-width: 860px;
+      margin: 32px auto;
+      padding: 0 18px 48px;
+      line-height: 1.7;
+      color: #18181b;
+      background: #f8fafc;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e4e4e7;
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+    }
+    h1 { color: #5b21b6; margin: 0 0 8px; font-size: 1.9rem; line-height: 1.25; }
+    h2 { color: #111827; margin-top: 28px; margin-bottom: 10px; font-size: 1.18rem; border-bottom: 1px solid #f1f5f9; padding-bottom: 6px; }
+    h3 { color: #374151; margin-top: 16px; margin-bottom: 6px; font-size: 1rem; }
+    p, li { color: #3f3f46; font-size: 0.97rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .meta-box {
+      background: #f5f3ff;
+      border: 1px solid #ddd6fe;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0 22px;
+      font-size: 0.92rem;
+    }
+    .highlight {
+      background: #ecfdf5;
+      border-left: 4px solid #10b981;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+    a { color: #5b21b6; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Privacy Policy — PaisaTrack</h1>
+    <div class="meta-box">
+      <strong>App Name:</strong> PaisaTrack — Student Money Manager<br />
+      <strong>Package Name:</strong> com.aistudio.paisatrack.mptrxk<br />
+      <strong>Effective Date:</strong> December 22, 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> December 23, 2026<br />
+      <strong>Developer Support Email:</strong> <a href="mailto:paisatrackhelp@gmail.com">paisatrackhelp@gmail.com</a>
+    </div>
+
+    <p>
+      Welcome to <strong>PaisaTrack</strong>. We built PaisaTrack with a strict <strong>Privacy-First and Offline-First</strong> philosophy. This Privacy Policy explains how PaisaTrack operates, why it is fundamentally different from automated finance or lending apps, what limited data is processed only when you opt in to cloud features, and how you maintain full ownership and deletion control over your information.
+    </p>
+
+    <h2>1. How PaisaTrack Is Different (Zero Financial Intrusion)</h2>
+    <div class="highlight">
+      <strong>We do NOT collect, read, sell, or monetize your personal financial life.</strong> Unlike traditional money trackers or credit apps, PaisaTrack is a 100% manual, self-managed ledger and group bill-splitting utility.
+    </div>
+    <ul>
+      <li><strong>No SMS or Notification Snooping:</strong> PaisaTrack never asks for or accesses your SMS inbox, bank alerts, OTPs, or call logs.</li>
+      <li><strong>No Bank Account, UPI PIN, or Card Linking:</strong> PaisaTrack never connects to your bank accounts, net banking credentials, UPI PINs, or payment gateways. Payment labels (such as "UPI" or "Cash") are strictly text tags entered manually by you for your own record-keeping.</li>
+      <li><strong>No Loans, Credit Scoring, or KYC Collection:</strong> PaisaTrack does not offer loans, collect Aadhaar/PAN/ID documents, or profile users for credit decisions.</li>
+      <li><strong>No Contacts Harvesting:</strong> PaisaTrack never reads or uploads your phone contact list.</li>
+      <li><strong>No Data Selling:</strong> We never sell, rent, trade, or share your personal records or financial entries with third-party data brokers or marketers.</li>
+    </ul>
+
+    <h2>2. Data Collection &amp; How Your Data Is Used</h2>
+
+    <h3>A. Offline Mode (Default — Zero Server Transmission)</h3>
+    <p>
+      If you use PaisaTrack without signing in, <strong>no personal financial data leaves your device</strong>. All transactions, monthly and category budgets, savings goals, recurring bill rules, custom categories, and app preferences are stored exclusively on your own device using Android Room (SQLite) and Jetpack DataStore Preferences.
+    </p>
+
+    <h3>B. Optional Google Sign-In, Cloud Backup &amp; Split Bills</h3>
+    <p>
+      Google Sign-In is strictly <strong>optional</strong> and used only if you choose to enable Cloud Backup &amp; Restore or participate in shared <strong>Split Bills</strong> groups with friends/roommates. When you choose to sign in, the following limited information is processed via Google Firebase:
+    </p>
+    <ul>
+      <li><strong>Account Information:</strong> Your Google display name, email address, and Firebase User ID (UID) strictly to authenticate your session and isolate your private cloud storage.</li>
+      <li><strong>User-Initiated Cloud Backups:</strong> If you tap Cloud Backup, your exported ledger snapshot is encrypted in transit (HTTPS/TLS) and stored in your private Firebase Cloud Firestore record protected by per-user security rules so only your authenticated account can read or restore it.</li>
+      <li><strong>Split Bills Group Data:</strong> When you create or join a Split group, shared group expenses, member display names, receipt images you attach, and settlement balances are synced only with members of that specific group.</li>
+      <li><strong>Push Notification Token (FCM):</strong> If you sign in and allow notifications, a Firebase Cloud Messaging (FCM) device token is stored with your account solely to deliver budget alerts, payment reminders, and Split group updates. When you sign out, the association between that device token and your account is removed.</li>
+    </ul>
+
+    <h2>3. App Permissions &amp; Why They Are Needed</h2>
+    <p>PaisaTrack follows Android's least-privilege model and only requests permissions strictly required for user-initiated features:</p>
+    <ul>
+      <li><strong>Camera (Optional):</strong> Requested only when you tap to scan a friend's PaisaTrack Split Group QR code. The camera feed is processed locally in memory to read the QR code and is never recorded or uploaded.</li>
+      <li><strong>Photo Picker (Zero Storage Permission):</strong> Uses Android's built-in privacy-preserving Photo Picker when you choose to attach a profile picture, receipt image, or QR screenshot. PaisaTrack never requests broad storage access (such as <code>READ_EXTERNAL_STORAGE</code> or <code>READ_MEDIA_IMAGES</code>).</li>
+      <li><strong>Notifications (Optional, Android 13+):</strong> Used only to show budget limit warnings, recurring bill reminders, and Split group alerts according to your settings.</li>
+      <li><strong>Internet &amp; Network State:</strong> Used only for optional Google Sign-In, Cloud Backup, Split Bills synchronization, and displaying non-intrusive online banner ads.</li>
+    </ul>
+
+    <h2>4. Advertising &amp; Third-Party Services</h2>
+    <ul>
+      <li><strong>Google Firebase (Authentication, Firestore, Cloud Messaging):</strong> Used strictly for user-initiated authentication, private backup storage, group bill synchronization, and notification delivery under Google's security and privacy standards.</li>
+      <li><strong>Banner Advertising:</strong> When your device is connected to the internet, PaisaTrack may display non-intrusive banner advertisements via a third-party ad network in designated layout slots (never blocking core actions or personal ledger editing). Ad partners may process basic non-sensitive device/network signals (such as IP address or user-agent) solely to serve and measure standard banner ads. PaisaTrack never shares your transactions, budgets, or financial notes with any ad network.</li>
+    </ul>
+
+    <h2>5. Data Retention, Export &amp; Complete Deletion</h2>
+    <ul>
+      <li><strong>Full Portability:</strong> You can export all your records anytime in JSON, CSV, or monthly PDF format directly to your device.</li>
+      <li><strong>Local Data Deletion:</strong> You can wipe all local records anytime using <em>Profile &rarr; Reset Application</em> or by uninstalling the app.</li>
+      <li><strong>Cloud Account &amp; Data Deletion:</strong> You can permanently delete your cloud account and associated cloud records directly inside the app via <em>Profile &rarr; Account &amp; Security &rarr; Delete Account</em>. You may also request complete deletion anytime by emailing <a href="mailto:paisatrackhelp@gmail.com">paisatrackhelp@gmail.com</a> from your registered email address; deletion requests are processed within 7 business days.</li>
+    </ul>
+
+    <h2>6. Data Security</h2>
+    <p>
+      All network communication with cloud services uses encrypted HTTPS/TLS channels. Access to Cloud Firestore backups and Split Bills groups is enforced via zero-trust server-side Firebase Security Rules ensuring users can only access their own backups and groups they belong to.
+    </p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      PaisaTrack is intended for general student and adult personal finance tracking and is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data through optional sign-in, please contact us immediately at <a href="mailto:paisatrackhelp@gmail.com">paisatrackhelp@gmail.com</a> so we can remove it promptly.
+    </p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect app improvements or legal requirements. Any updates will be published on this page with an updated "Last Updated" date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      For any privacy questions, security concerns, or data deletion requests, please contact:<br />
+      <strong>PaisaTrack Support</strong><br />
+      Email: <a href="mailto:paisatrackhelp@gmail.com">paisatrackhelp@gmail.com</a>
+    </p>
+  </div>
+</body>
+</html>
